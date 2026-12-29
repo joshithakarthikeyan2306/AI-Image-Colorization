@@ -49,3 +49,21 @@ The system successfully generates a colourized image from the original image fro
 
 ## Author
 Developed as an AI and image processing project.
+
+## Project Structure
+
+```text
+AI-Image-Colorization/
+│
+├── README.md
+├── requirements.txt
+├── GenAI_Image_Colorization.ipynb
+├── original_image.png
+└── colorized_output.png
+```
+
+## Future Improvements
+- Improve colour prediction accuracy.
+- Support multiple image formats.
+- Build a simple web interface.
+- Enable batch image colorization.
