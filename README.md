@@ -39,9 +39,12 @@ The system generates a colourized version of the uploaded image.
 This project demonstrates the use of artificial intelligence and deep learning for automatic image colorization using Python and OpenCV.
 
 ## Project Results
-Original Image
+### Original Image
+![Original Image](original_image.png)
 
 ## AI Colorized Image
+![AI Colorized Output](colorized_output.png)
+
 The system successfully generates a colourized image from the original image from the original photograph using a pretrained AI model
 
 ## Author
