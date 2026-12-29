@@ -50,6 +50,10 @@ The system successfully generates a colourized image from the original image fro
 ## Author
 Developed as an AI and image processing project.
 
+## Project Demo
+
+![AI Image Colorization Demo](project-demo.png)
+
 ## Project Structure
 
 ```text
